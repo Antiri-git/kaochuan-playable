@@ -5,7 +5,7 @@
 
 ## ⬇️ 下载
 
-**[烤串_可玩版_20261213.zip](https://github.com/Antiri-git/kaochuan-playable/releases)** · 118 MB
+**[烤串_可玩版_20261213.zip](https://github.com/Antiri-git/kaochuan-playable/releases/download/v2026.12.13/kaochuan-playable-2026-12-13.zip)** · 118 MB
 
 SHA-256：`895F11A4A108B164C4A70E7E528C51A3B3666FAD0937D042A372BA741E6B6E78`
 
